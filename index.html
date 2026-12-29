@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b6b50">
+<title>Budget Tracker</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1 id="title">Budget</h1><div id="yr"><button data-a="prev" aria-label="Previous year">‹</button><b id="fy"></b><button data-a="next" aria-label="Next year">›</button></div></header>
+<main id="view"></main>
+<div id="toast" role="status" hidden></div>
+<nav>
+<button data-tab="month">📅<span>Month</span></button>
+<button data-tab="home">📊<span>Year</span></button>
+<button data-tab="hist">🧾<span>History</span></button>
+<button data-tab="add" class="plus">＋<span>Add</span></button>
+<button data-tab="budget">🎯<span>Budget</span></button>
+<button data-tab="more">⚙️<span>More</span></button>
+</nav>
+<script src="app.js"></script>
+</body>
+</html>
